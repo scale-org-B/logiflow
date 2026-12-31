@@ -1,0 +1,187 @@
+/**
+ * LogiFlow Design Tokens
+ * Flexport-inspired enterprise logistics design system.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Color Palette - Neutrals / Grayscale */
+  --color-white: #ffffff;
+  --color-slate-50: #f3f6f8;
+  --color-slate-100: #eaf0f4;
+  --color-slate-150: #e0e9ef;
+  --color-slate-200: #d4e0e8;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475467;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #071a2e;
+  --color-slate-950: #03111f;
+
+  /* Primary Brand / Accent (Cobalt & Enterprise Navy) */
+  --color-brand-50: #eaf5fb;
+  --color-brand-100: #d6edf8;
+  --color-brand-200: #addcf1;
+  --color-brand-400: #4da7db;
+  --color-brand-500: #258dc8;
+  --color-brand-600: #176fae;
+  --color-brand-700: #12598e;
+  --color-brand-800: #104a75;
+  --color-brand-900: #0a3153;
+
+  /* Route language from the brand poster */
+  --color-route-orange: #ff6714;
+  --color-route-orange-dark: #d94f08;
+  --color-route-cyan: #44c5e1;
+  --color-asphalt: #071a2e;
+
+  /* Semantic Status: Success */
+  --color-success-50: #f0fdf4;
+  --color-success-100: #dcfce7;
+  --color-success-200: #bbf7d0;
+  --color-success-400: #4ade80;
+  --color-emerald-400: #34d399;
+  --color-success-600: #16a34a;
+  --color-success-700: #15803d;
+  --color-success-800: #166534;
+  --color-success-900: #14532d;
+
+  /* Semantic Status: Warning */
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-200: #fde68a;
+  --color-warning-300: #fcd34d;
+  --color-warning-600: #d97706;
+  --color-warning-700: #b45309;
+  --color-warning-800: #92400e;
+  --color-warning-900: #78350f;
+
+  /* Semantic Status: Danger / Error */
+  --color-danger-50: #fef2f2;
+  --color-danger-100: #fee2e2;
+  --color-danger-200: #fecaca;
+  --color-danger-300: #fca5a5;
+  --color-danger-600: #dc2626;
+  --color-danger-700: #b91c1c;
+  --color-danger-800: #991b1b;
+  --color-danger-900: #7f1d1d;
+
+  /* Semantic Status: Info / In-Transit */
+  --color-info-50: #f0f9ff;
+  --color-info-100: #e0f2fe;
+  --color-info-200: #bae6fd;
+  --color-info-600: #0284c7;
+  --color-info-700: #0369a1;
+  --color-info-800: #075985;
+
+  /* Semantic Functional Tokens */
+  --bg-app: var(--color-slate-50);
+  --bg-surface: var(--color-white);
+  --bg-surface-subtle: var(--color-slate-50);
+  --bg-surface-hover: var(--color-slate-100);
+  --bg-surface-active: var(--color-slate-200);
+
+  --bg-sidebar: var(--color-asphalt);
+  --bg-sidebar-hover: #0d2946;
+  --bg-sidebar-active: #123b61;
+
+  --text-primary: var(--color-slate-900);
+  --text-secondary: var(--color-slate-600);
+  /* Slate-550 equivalent >= 4.5:1 contrast on both #ffffff and #f3f6f8 */
+  --text-muted: #526174;
+  --text-inverse: var(--color-white);
+  --text-brand: var(--color-brand-600);
+
+  --border-subtle: #eaecf0;
+  --border-default: var(--color-slate-200);
+  --border-strong: var(--color-slate-300);
+  --border-focus: var(--color-route-cyan);
+
+  /* Typography (relative rem scale honoring user/OS font preferences) */
+  --font-sans: "Inter Variable", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+
+  /* Spacing Scale (4/8px base) */
+  --space-0: 0px;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Border Radii (Asphalt Control Tower sharp industrial geometry) */
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-2xl: 10px;
+  --radius-full: 9999px;
+
+  /* Elevations & Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.07), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.03);
+  --shadow-xl: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+  --shadow-dropdown: 0 10px 24px -4px rgba(15, 23, 42, 0.12), 0 4px 8px -2px rgba(15, 23, 42, 0.04);
+  --shadow-modal: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+
+  /* Z-index layers */
+  --z-fixed: 900;
+  --z-modal: 1000;
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 2px var(--color-brand-600);
+  --focus-ring-offset: 0 0 0 2px var(--color-white), 0 0 0 4px var(--color-brand-600);
+
+  /* Transitions */
+  --transition-fast: 120ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-base: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 240ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout Widths */
+  --layout-max-width: 1440px;
+  --sidebar-width: 256px;
+  --sidebar-collapsed-width: 68px;
+  --header-height: 64px;
+}
